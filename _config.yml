@@ -49,8 +49,8 @@ navigation:
     url: "/research/"
   - title: "Resources"
     url: "/resources/"
-  - title: "Gallery"
-    url: "/gallery/"
+  - title: "Blog"
+    url: "https://substack.com/@lysandre2/notes"
 
 # Defaults
 defaults:
