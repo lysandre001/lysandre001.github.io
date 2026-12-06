@@ -11,13 +11,11 @@ My Ph.D. research takes a relational perspective on proactive AI agents, unfoldi
 
 Before my Ph.D., I worked as a UX researcher on Alibaba’s advertising system and later at an EdTech startup building LLM- and ML-powered personalized learning tools; I have also delivered nonprofit AI literacy workshops to over 1,000 K–12 teachers. I welcome collaborations in human–agent interaction research, AI product development, and AI literacy course design—feel free to reach out!
 
-
 ## Research Interests
 
 * Digital Humanities
 * Human agent interaction
-* AI applictaions
-
+* AI applications
 
 ## News and Updates
 
@@ -34,6 +32,3 @@ Before my Ph.D., I worked as a UX researcher on Alibaba’s advertising system a
 **Sept 2024**: Collaborated with the [Teacher Development Center at Tsinghua University](https://mp.weixin.qq.com/s/WAuy9aY9HN8pwS1RzsJg6w), sharing knowledge on prompt engineering and intelligent-agent design with university faculty.
 
 **Dec 2023**: Published a short article on gamified teaching and relationships, featured by the [Chen Yidan Foundation](https://mp.weixin.qq.com/s/f0mOL_MxMJyAyOGUdA1bGA)—grateful for the support!
-
-
-
